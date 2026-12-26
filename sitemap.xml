@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mishanone.ru/</loc>
     <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://mishanone.ru/assets/photo-e74f044b6f5a.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mishanone.ru/assets/photo-e2012e1fe028.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mishanone.ru/assets/photo-73c16e66aa6a.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mishanone.ru/assets/photo-3b06bdc83466.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mishanone.ru/assets/photo-fa8ce6693edd.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mishanone.ru/assets/photo-95d1d9ee8ac1.png</image:loc></image:image>
+    <image:image><image:loc>https://mishanone.ru/assets/photo-b30e74858f27.png</image:loc></image:image>
   </url>
 </urlset>
